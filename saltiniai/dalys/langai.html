@@ -1,0 +1,24 @@
+<dialog id="modal">
+  <button class="round close" type="button" data-close aria-label="Uždaryti">✕</button>
+  <div class="modal">
+    <div class="modal-img"><img id="m-img" alt=""></div>
+    <div class="modal-body" id="m-body"></div>
+  </div>
+</dialog>
+
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <div class="viewer-top" tabindex="-1" autofocus>
+    <div class="viewer-title">
+      <p id="v-title"></p>
+      <span id="v-count" aria-live="polite"></span>
+    </div>
+    <button class="btn flame sm viewer-ask" type="button" id="v-ask">Noriu panašaus</button>
+    <button class="round" type="button" data-close aria-label="Uždaryti">✕</button>
+  </div>
+  <div class="viewer-stage" id="v-stage">
+    <img id="v-img" alt="">
+    <button class="round viewer-prev" type="button" id="v-prev" aria-label="Ankstesnė nuotrauka"><svg><use href="#i-left"/></svg></button>
+    <button class="round viewer-next" type="button" id="v-next" aria-label="Kita nuotrauka"><svg><use href="#i-right"/></svg></button>
+  </div>
+  <div class="viewer-thumbs" id="v-thumbs"></div>
+</dialog>

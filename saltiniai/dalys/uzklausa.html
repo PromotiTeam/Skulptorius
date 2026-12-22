@@ -1,0 +1,38 @@
+<section class="wrap" id="uzklausa" aria-labelledby="h-uzklausa">
+  <div class="contact">
+    <div>
+      <h{{h}} id="h-uzklausa">Aptarkime <span class="dim">jūsų užsakymą</span></h{{h}}>
+      <p class="lead">Parašykite, ko reikia, ir perskambinsime su pasiūlymu. Patogiau kalbėtis? Skambinkite.</p>
+      <ul class="contact-list">
+        <li><span class="ico"><svg><use href="#i-phone"/></svg></span><div><small>Telefonas</small><a href="tel:{{telHref}}">{{tel}}</a></div></li>
+        <li><span class="ico"><svg><use href="#i-mail"/></svg></span><div><small>El. paštas</small><a href="mailto:{{email}}">{{email}}</a></div></li>
+        <li><span class="ico"><svg><use href="#i-pin"/></svg></span><div><small>Adresas</small><a href="https://www.google.com/maps/search/?api=1&amp;query=%C5%BDeimi%C5%B3+g.+10A%2C+Gink%C5%ABnai%2C+%C5%A0iauli%C5%B3+r." target="_blank" rel="noopener">Žeimių g. 10A-213A, Ginkūnų k., Šiaulių r.</a></div></li>
+        <li><span class="ico"><svg><use href="#i-fb"/></svg></span><div><small>Facebook</small><a href="https://facebook.com/vigo.lt" target="_blank" rel="noopener">facebook.com/vigo.lt</a></div></li>
+      </ul>
+      <p class="open-state" id="open-state">Darbo laikas</p>
+      <table class="hours">
+        <tr><th scope="row">Pirmadienį–ketvirtadienį</th><td>9:00–18:00</td></tr>
+        <tr><th scope="row">Penktadienį</th><td>9:00–17:00</td></tr>
+        <tr><th scope="row">Šeštadienį</th><td>9:00–13:00</td></tr>
+        <tr><th scope="row">Sekmadienį</th><td>nedirbame</td></tr>
+      </table>
+    </div>
+
+    <form class="form" id="form" novalidate>
+      <div><label for="f-vardas">Vardas</label><input id="f-vardas" name="vardas" autocomplete="name" required></div>
+      <div><label for="f-telefonas">Telefonas</label><input id="f-telefonas" name="telefonas" type="tel" inputmode="tel" autocomplete="tel" required></div>
+      <div><label for="f-email">El. paštas <span class="opt">(nebūtina)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+      <div><label for="f-paslauga">Paslauga</label>
+        <select id="f-paslauga" name="paslauga">
+          <option>Paminklas</option><option>Kapo dengimas</option><option>Raidžių kalimas</option><option>Restauravimas</option><option>Skulptūra</option><option>Kryžius ar koplytstulpis</option><option>Graviravimas ar lenta</option><option>Akmens plokštės</option><option>Kita</option>
+        </select></div>
+      <div class="full" id="picked-box" hidden><label>Pridėta prie užklausos</label><ul class="picked" id="picked"></ul></div>
+      <div class="full"><label for="f-zinute">Žinutė <span class="opt">(nebūtina)</span></label><textarea id="f-zinute" name="zinute" placeholder="Pvz., kurios kapinės, matmenys, norimas terminas"></textarea></div>
+      <div class="full"><label for="f-foto">Nuotrauka ar eskizas <span class="opt">(iki 3 failų, kartu iki 10 MB)</span></label><input id="f-foto" name="foto[]" type="file" accept="image/*,.pdf" multiple></div>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="full check"><input type="checkbox" id="f-sutikimas" name="sutikimas" value="taip" required><label for="f-sutikimas">Sutinku, kad pateikti duomenys būtų naudojami atsakyti į užklausą, kaip aprašyta <a href="privatumo-politika.html">privatumo politikoje</a>.</label></div>
+      <div class="full"><button class="btn flame" type="submit" style="width:100%">Siųsti užklausą</button></div>
+      <div class="full status" role="status" hidden></div>
+    </form>
+  </div>
+</section>

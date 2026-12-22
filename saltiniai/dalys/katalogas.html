@@ -1,0 +1,28 @@
+<section class="wrap panel notched" id="katalogas" aria-labelledby="h-katalogas">
+  <div class="notch" aria-hidden="true">
+    <svg viewBox="0 0 60 35" preserveAspectRatio="none"><path d="M60 0C36 0 30 35 0 35H60Z"/></svg><i></i>
+    <svg viewBox="0 0 60 35" preserveAspectRatio="none"><path d="M0 0C24 0 30 35 60 35H0Z"/></svg>
+  </div>
+  <div class="center">
+    <h{{h}} id="h-katalogas">Raskite <span class="dim">tinkamą paminklą</span></h{{h}}>
+    <p class="lead">Išsirinkite modelį ir pridėkite jį prie užklausos. Neradote? Pagaminsime pagal jūsų pavyzdį arba suprojektuosime naują.</p>
+  </div>
+  <div class="filters" role="search" aria-label="Paminklų atranka">
+    <label class="field"><span>Akmuo</span>
+      <select id="f-tonas"><option value="">visi</option><option value="juodas">juodas</option><option value="aurora">rusvai margas (Aurora)</option><option value="raudonas">raudonas</option><option value="melsvas">melsvas (Orionas)</option><option value="zalsvas">žalsvas</option></select></label>
+    <label class="field"><span>Sudėtis</span>
+      <select id="f-dalys"><option value="">visos</option><option value="viena">vienos dalies</option><option value="kelios">kelių dalių</option></select></label>
+    <label class="field"><span>Kaina</span>
+      <select id="f-kaina"><option value="">bet kokia</option><option value="0-400">iki 400 €</option><option value="401-700">401–700 €</option><option value="701-1000">701–1000 €</option><option value="1001-99999">virš 1000 €</option></select></label>
+    <label class="field"><span>Modelio kodas</span><input id="f-kodas" type="search" placeholder="pvz., 124" autocomplete="off"></label>
+  </div>
+  <div class="result-line">
+    <span id="count" aria-live="polite"></span>
+    <label>Rikiuoti: <select id="f-sort" class="link" style="background:transparent"><option value="">katalogo tvarka</option><option value="asc">pigiausi viršuje</option><option value="desc">brangiausi viršuje</option></select></label>
+  </div>
+  <ul class="grid-models" id="models"></ul>
+  <div class="empty" id="empty" hidden><h3>Tokio modelio nėra</h3><p class="lead" style="margin-inline:auto">Pakeiskite atranką arba atsiųskite patikusio paminklo nuotrauką, ir pagaminsime pagal ją.</p><p style="margin-top:18px"><button class="btn" type="button" id="reset">Rodyti visus</button></p></div>
+  <div class="more"><button class="btn" type="button" id="more">Rodyti daugiau</button></div>
+  <p class="fine">Nurodytos komplekto (paminklo su pamatu) kainos yra orientacinės. Galiojančią kainą patvirtinsime telefonu.</p>
+  <noscript><p class="fine">Katalogui peržiūrėti reikia JavaScript. Paskambinkite {{tel}}.</p></noscript>
+</section>

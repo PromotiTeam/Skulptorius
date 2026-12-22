@@ -1,0 +1,26 @@
+<section class="wrap" id="dengimas" aria-labelledby="h-dengimas">
+  <div class="inner cover">
+    <div>
+      <h{{h}} id="h-dengimas">Kapo dengimas <span class="dim">akmens plokštėmis</span></h{{h}}>
+      <p class="lead">Tvarkinga kapavietė, kurios nereikia ravėti. Parenkame akmenį ir raštą, išliejame pamatus ir sumontuojame.</p>
+      <div class="calc">
+        <div class="row"><label for="c-ilgis">Dengiamas ilgis</label><output class="val" id="o-ilgis" for="c-ilgis">2,2 m</output></div>
+        <input type="range" id="c-ilgis" min="1" max="4" step="0.1" value="2.2">
+        <div class="row"><label for="c-plotis">Dengiamas plotis</label><output class="val" id="o-plotis" for="c-plotis">1,2 m</output></div>
+        <input type="range" id="c-plotis" min="0.6" max="4" step="0.1" value="1.2">
+        <div class="total" aria-live="polite">
+          <div><small>Plotas</small><b id="o-plotas">2,64 m²</b></div>
+          <div style="text-align:right"><small>Preliminari kaina nuo</small><strong id="o-suma">396 €</strong></div>
+        </div>
+        <button class="btn" type="button" id="calc-ask">Gauti tikslią kainą</button>
+        <p class="fine">Skaičiuojama nuo 150 € už m² dengimo granitu. Galutinė suma priklauso nuo pasirinkto akmens, rašto, pamatų ir vietos.</p>
+      </div>
+    </div>
+    <div id="akmenys" style="scroll-margin-top:92px">
+      <h3>Akmens pavyzdžiai</h3>
+      <p class="lead" style="margin-top:8px">Paspauskite ant akmens, pamatysite matmenis ir galėsite pridėti jį prie užklausos.</p>
+      <ul class="stones" id="stones"></ul>
+      <div class="stone-more"><button class="btn ghost sm" type="button" id="stone-more">Rodyti visus akmenis</button></div>
+    </div>
+  </div>
+</section>

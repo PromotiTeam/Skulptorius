@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "svetaine",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["D:/!E/Desktop/Sculpturos/.claude/serve.js"],
+      "port": 4317
+    }
+  ]
+}

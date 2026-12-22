@@ -1,0 +1,43 @@
+<div class="wrap" id="virsus">
+  <div class="hero">
+    <h1>Paminklai ir skulptūros, <span class="dim">kurios išlieka kartoms</span></h1>
+    <div class="hero-side">
+      <p>Skulptoriaus Remigijaus Šležo dirbtuvės Šiauliuose. Projektuojame, gaminame ir montuojame akmens, bronzos ir ąžuolo darbus visoje Lietuvoje.</p>
+      <form class="quick" id="quick" novalidate>
+        <fieldset style="border:0;padding:0;margin:0">
+          <legend class="sr">Kas jus domina?</legend>
+          <div class="tabs">
+            <label><input type="radio" name="paslauga" value="Paminklas" checked><span>Paminklas</span></label>
+            <label><input type="radio" name="paslauga" value="Kapo dengimas"><span>Kapo dengimas</span></label>
+            <label><input type="radio" name="paslauga" value="Raidžių kalimas"><span>Raidžių kalimas</span></label>
+            <label><input type="radio" name="paslauga" value="Skulptūra"><span>Skulptūra</span></label>
+          </div>
+        </fieldset>
+        <div class="pill">
+          <label class="sr" for="q-tel">Jūsų telefono numeris</label>
+          <input id="q-tel" name="telefonas" type="tel" inputmode="tel" autocomplete="tel" placeholder="Jūsų telefono numeris">
+          <button class="btn flame" type="submit">Perskambinkite man</button>
+        </div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="quick-note">Perskambinsime darbo valandomis. Numerį naudosime tik tam. <a href="privatumo-politika.html">Privatumas</a></p>
+        <div class="status" role="status" hidden></div>
+      </form>
+      <p class="quote">Akmens gaminiai: natūralumas ir ilgaamžiškumas.</p>
+    </div>
+    <div class="stage" id="stage">
+      <img class="on" src="img/foto/hero-zuvis.webp" width="1115" height="926" alt="Granito skulptūra: vaikas, apkabinęs žuvį" fetchpriority="high" data-title="Vaikas ir žuvis" data-text="Granito skulptūra, autorinis darbas." data-kind="Skulptūra">
+      <img src="img/foto/hero-kapaviete.webp" width="1199" height="900" alt="Kapavietės kompleksas su banguotomis akmens juostomis" loading="lazy" data-title="Kapavietės kompleksas" data-text="Paminklas, suoliukas ir danga, suprojektuoti kaip visuma." data-kind="Kapo dengimas">
+      <img src="img/foto/hero-angelas.webp" width="1199" height="900" alt="Balto akmens paminklas su juodai baltu akmenėlių raštu" loading="lazy" data-title="Šviesaus akmens kompleksas" data-text="Paminklas ir akmenėlių raštas pagal individualų projektą." data-kind="Paminklas">
+      <img src="img/foto/hero-laukas.webp" width="1600" height="1066" alt="Akmens skulptūra pievoje po mėlynu dangumi" loading="lazy" data-title="Skulptūra kraštovaizdyje" data-text="Lauko akmens kompozicija atviroje erdvėje." data-kind="Skulptūra">
+      <div class="cut">
+        <h2 id="stage-title">Vaikas ir žuvis</h2>
+        <p id="stage-text">Granito skulptūra, autorinis darbas.</p>
+        <div class="cut-row">
+          <a class="tag" id="stage-ask" href="#uzklausa">Noriu panašaus</a>
+          <button class="round" type="button" id="stage-prev" aria-label="Ankstesnis darbas"><svg><use href="#i-left"/></svg></button>
+          <button class="round flame" type="button" id="stage-next" aria-label="Kitas darbas"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
