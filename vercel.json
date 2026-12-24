@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "svetaine",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/VIGO/:path*", "destination": "/", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Paminklai/:path*", "destination": "/paminklai.html", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Raides/:path*", "destination": "/paslaugos.html#raides", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Akmens-plok-t-s/:path*", "destination": "/kapu-dengimas.html#akmenys", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Akmens-skaldel(.*)", "destination": "/kapu-dengimas.html#skaldele", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai(.*)", "destination": "/paslaugos.html", "statusCode": 301 },
+    { "source": "/PLOKSCIU-DENGIMO-PAVYZDZIAI/:path*", "destination": "/kapu-dengimas.html#pavyzdziai", "statusCode": 301 },
+    { "source": "/Remigijaus-Galerija/:path*", "destination": "/darbai.html", "statusCode": 301 },
+    { "source": "/K-rybin-biografija/:path*", "destination": "/skulptorius.html", "statusCode": 301 },
+    { "source": "/APIE-MUS/:path*", "destination": "/skulptorius.html", "statusCode": 301 },
+    { "source": "/Akcijos/:path*", "destination": "/", "statusCode": 301 },
+    { "source": "/KONTAKTAI/:path*", "destination": "/kontaktai.html", "statusCode": 301 }
+  ]
+}

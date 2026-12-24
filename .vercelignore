@@ -1,0 +1,10 @@
+# Vercel neturi PHP: be šios eilutės send.php būtų atiduodamas kaip paprastas tekstas
+svetaine/send.php
+svetaine/.htaccess
+svetaine/.user.ini
+
+# Svetainei nereikalingi failai
+originalios-nuotraukos
+saltiniai
+.claude
+*.md
