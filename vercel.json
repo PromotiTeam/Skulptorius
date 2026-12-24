@@ -14,17 +14,17 @@
     }
   ],
   "redirects": [
-    { "source": "/VIGO/:path*", "destination": "/", "statusCode": 301 },
-    { "source": "/Akmens-gaminiai/Paminklai/:path*", "destination": "/paminklai.html", "statusCode": 301 },
-    { "source": "/Akmens-gaminiai/Raides/:path*", "destination": "/paslaugos.html#raides", "statusCode": 301 },
-    { "source": "/Akmens-gaminiai/Akmens-plok-t-s/:path*", "destination": "/kapu-dengimas.html#akmenys", "statusCode": 301 },
+    { "source": "/VIGO(/.*)?", "destination": "/", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Paminklai(/.*)?", "destination": "/paminklai.html", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Raides(/.*)?", "destination": "/paslaugos.html#raides", "statusCode": 301 },
+    { "source": "/Akmens-gaminiai/Akmens-plok-t-s(/.*)?", "destination": "/kapu-dengimas.html#akmenys", "statusCode": 301 },
     { "source": "/Akmens-gaminiai/Akmens-skaldel(.*)", "destination": "/kapu-dengimas.html#skaldele", "statusCode": 301 },
     { "source": "/Akmens-gaminiai(.*)", "destination": "/paslaugos.html", "statusCode": 301 },
-    { "source": "/PLOKSCIU-DENGIMO-PAVYZDZIAI/:path*", "destination": "/kapu-dengimas.html#pavyzdziai", "statusCode": 301 },
-    { "source": "/Remigijaus-Galerija/:path*", "destination": "/darbai.html", "statusCode": 301 },
-    { "source": "/K-rybin-biografija/:path*", "destination": "/skulptorius.html", "statusCode": 301 },
-    { "source": "/APIE-MUS/:path*", "destination": "/skulptorius.html", "statusCode": 301 },
-    { "source": "/Akcijos/:path*", "destination": "/", "statusCode": 301 },
-    { "source": "/KONTAKTAI/:path*", "destination": "/kontaktai.html", "statusCode": 301 }
+    { "source": "/PLOKSCIU-DENGIMO-PAVYZDZIAI(/.*)?", "destination": "/kapu-dengimas.html#pavyzdziai", "statusCode": 301 },
+    { "source": "/Remigijaus-Galerija(/.*)?", "destination": "/darbai.html", "statusCode": 301 },
+    { "source": "/K-rybin-biografija(/.*)?", "destination": "/skulptorius.html", "statusCode": 301 },
+    { "source": "/APIE-MUS(/.*)?", "destination": "/skulptorius.html", "statusCode": 301 },
+    { "source": "/Akcijos(/.*)?", "destination": "/", "statusCode": 301 },
+    { "source": "/KONTAKTAI(/.*)?", "destination": "/kontaktai.html", "statusCode": 301 }
   ]
 }
